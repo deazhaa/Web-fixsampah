@@ -1,0 +1,204 @@
+.register,
+.register * {
+  box-sizing: border-box;
+}
+.register {
+  background: #ffffff;
+  height: 832px;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+.sudah-punya-akun-login {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 963px;
+  top: 926px;
+}
+.frame-1 {
+  background: #ebebeb;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 457px;
+  height: 59px;
+  position: absolute;
+  left: 139px;
+  top: 316px;
+}
+.nama {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: relative;
+}
+.frame-7 {
+  background: #ebebeb;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 457px;
+  height: 59px;
+  position: absolute;
+  left: 665px;
+  top: 316px;
+}
+.nomer-hp {
+  color: #141414;
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: relative;
+}
+.frame-9 {
+  background: #ebebeb;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 457px;
+  height: 59px;
+  position: absolute;
+  left: 665px;
+  top: 406px;
+}
+.password {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: relative;
+}
+.frame-8 {
+  background: #ebebeb;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 457px;
+  height: 59px;
+  position: absolute;
+  left: 139px;
+  top: 406px;
+}
+.email {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: relative;
+}
+.frame-326 {
+  background: #ebebeb;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 457px;
+  height: 59px;
+  position: absolute;
+  left: 139px;
+  top: 495px;
+}
+.jenis-kelamin {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: relative;
+}
+.frame-327 {
+  background: #ebebeb;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 457px;
+  height: 59px;
+  position: absolute;
+  left: 665px;
+  top: 495px;
+}
+.konfirmasi-password {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: relative;
+}
+.rectangle-3 {
+  background: #1b5e20;
+  border-radius: 12px;
+  width: 516px;
+  height: 76px;
+  position: absolute;
+  left: 382px;
+  top: 627px;
+}
+.register2 {
+  color: #fbfafa;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 590px;
+  top: 651px;
+}
+.rectangle-8 {
+  background: #388e3c;
+  width: 100%;
+  height: 127px;
+  position: absolute;
+  left: 0px;
+  top: 51px;
+}
+.silahkan-melakukan-pendaftaran {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 295px;
+  top: 84px;
+  width: 689px;
+  height: 60px;
+}

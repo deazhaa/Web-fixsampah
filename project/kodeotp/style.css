@@ -1,0 +1,141 @@
+.kode-otp,
+.kode-otp * {
+  box-sizing: border-box;
+}
+.kode-otp {
+  background: #ffffff;
+  height: 832px;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+.sudah-punya-akun-login {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 963px;
+  top: 926px;
+}
+.frame-7 {
+  background: #f0eeee;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  width: 649px;
+  height: 304px;
+  position: absolute;
+  left: 315px;
+  top: 253px;
+}
+.masukkan-kode-otp {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 94px;
+  top: 100px;
+}
+.frame-326 {
+  background: #c8c5c5;
+  border-radius: 10px;
+  padding: 10px 20px 10px 20px;
+  width: 365px;
+  height: 51px;
+  position: absolute;
+  left: 94px;
+  top: 124px;
+}
+.kode-otp2 {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: absolute;
+  left: 20px;
+  top: 13.5px;
+}
+._00-59 {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: absolute;
+  left: 292px;
+  top: 13px;
+}
+.masukkan-6-angka-verifikasi-dari-email-anda {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 94px;
+  top: 188px;
+}
+.rectangle-9 {
+  background: #1b5e20;
+  border-radius: 12px;
+  width: 107px;
+  height: 55px;
+  position: absolute;
+  left: 476px;
+  top: 124px;
+}
+.kirim-ulang {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 486px;
+  top: 140px;
+}
+.rectangle-3 {
+  background: #1b5e20;
+  border-radius: 12px;
+  width: 516px;
+  height: 76px;
+  position: absolute;
+  left: 382px;
+  top: 603px;
+}
+.verifikasi {
+  color: #fbfafa;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 584px;
+  top: 627px;
+}
+.rectangle-8 {
+  background: #388e3c;
+  width: 100%;
+  height: 127px;
+  position: absolute;
+  left: 0px;
+  top: 51px;
+}
+.verifikasi-akun {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 479px;
+  top: 84px;
+  width: 322px;
+  height: 60px;
+}

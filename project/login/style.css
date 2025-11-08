@@ -1,0 +1,123 @@
+.login,
+.login * {
+  box-sizing: border-box;
+}
+.login {
+  background: #ffffff;
+  height: 832px;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+.rectangle-5 {
+  background: #ffffff;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: #858080;
+  border-width: 2px;
+  width: 406px;
+  height: 70px;
+  position: absolute;
+  left: 136px;
+  top: 460px;
+}
+.rectangle-6 {
+  background: #ffffff;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: #858080;
+  border-width: 2px;
+  width: 406px;
+  height: 70px;
+  position: absolute;
+  left: 136px;
+  top: 342px;
+}
+.group-1 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-62 {
+  background: #1b5e20;
+  border-radius: 10px;
+  width: 341px;
+  height: 72px;
+  position: absolute;
+  left: 169px;
+  top: 578px;
+}
+.login2 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 312px;
+  top: 602px;
+}
+.login3 {
+  color: #000000;
+  text-align: center;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 133px;
+  top: 119px;
+}
+.tidak-punya-akun-register {
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 133px;
+  top: 690px;
+}
+.tidak-punya-akun-register-span {
+  color: #000000;
+}
+.tidak-punya-akun-register-span2 {
+  color: #0033ff;
+}
+.nama {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 140px;
+  top: 309px;
+}
+.nama2 {
+  color: #141414;
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 133px;
+  top: 179px;
+  width: 444px;
+}
+.nama3 {
+  color: #141414;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 140px;
+  top: 424px;
+}
+.community-service-photos-download-free-high-quality-pictures-freepik-1 {
+  width: 554px;
+  height: 832px;
+  position: absolute;
+  left: 726px;
+  top: 0px;
+  object-fit: cover;
+  aspect-ratio: 554/832;
+}

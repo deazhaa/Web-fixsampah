@@ -1,0 +1,358 @@
+.home-page,
+.home-page * {
+  box-sizing: border-box;
+}
+.home-page {
+  background: #ffffff;
+  height: 832px;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+.ellipse-1 {
+  background: #b9e6fe;
+  border-radius: 50%;
+  width: 108px;
+  height: 105px;
+  position: absolute;
+  left: 1064px;
+  top: 671px;
+}
+.div {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  position: absolute;
+  left: 1106px;
+  top: 694px;
+  width: 24px;
+  height: 42px;
+}
+.frame-342 {
+  background: #388e3c;
+  padding: 10px;
+  width: 100%;
+  height: 114px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: hidden;
+}
+.frame-341 {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 773px;
+  position: absolute;
+  left: 40px;
+  top: 66px;
+}
+.frame-334 {
+  background: #388e3c;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 131px;
+  position: relative;
+  overflow: hidden;
+}
+.image {
+  flex-shrink: 0;
+  width: 103px;
+  height: 44px;
+  position: relative;
+  overflow: hidden;
+}
+.beranda {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: absolute;
+  left: 14px;
+  top: 7px;
+  width: 101px;
+  height: 31px;
+}
+.frame-339 {
+  background: #388e3c;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 103px;
+  position: relative;
+  overflow: hidden;
+}
+.edukasi {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: absolute;
+  left: 14px;
+  top: 7px;
+  width: 100px;
+  height: 31px;
+}
+.frame-335 {
+  background: #388e3c;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 151px;
+  position: relative;
+  overflow: hidden;
+}
+.layanan {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: absolute;
+  left: 18px;
+  top: 5px;
+  width: 116px;
+  height: 35px;
+}
+.frame-336 {
+  background: #388e3c;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 103px;
+  position: relative;
+  overflow: hidden;
+}
+.kontak {
+  color: #ffffff;
+  text-align: center;
+  position: absolute;
+  left: 0px;
+  top: 7px;
+  width: 99px;
+  height: 30px;
+}
+.kontak-span {
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+.kontak-span2 {
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+.frame-340 {
+  background: #388e3c;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 223px;
+  position: relative;
+  overflow: hidden;
+}
+.tentang-kami {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: absolute;
+  left: 63px;
+  top: 0px;
+  width: 112px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-3422 {
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  left: 1009px;
+  top: 57px;
+}
+.frame-3362 {
+  background: #388e3c;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 103px;
+  height: 36px;
+  position: relative;
+  overflow: hidden;
+}
+.login {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: absolute;
+  left: 11px;
+  top: 6px;
+  width: 81.9px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-3392 {
+  background: #388e3c;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 103px;
+  height: 36px;
+  position: relative;
+  overflow: hidden;
+}
+.image2 {
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 44px;
+  position: relative;
+  overflow: hidden;
+}
+.register {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  width: 95px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mari-bersama-menjaga-bumi-dengan-langkah-sederhana-kurangi-sampah-daur-ulang-dan-gunakan-kembali-setiap-tindakan-kecil-anda-memiliki-dampak-besar-bagi-masa-depan-bumi-kita {
+  color: #000000;
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 73px;
+  top: 295px;
+  width: 625px;
+}
+.frame-379 {
+  width: 681px;
+  height: 97px;
+  position: absolute;
+  left: 73px;
+  top: 532px;
+  overflow: hidden;
+}
+.frame-386 {
+  width: 643px;
+  height: 108px;
+  position: absolute;
+  left: 9px;
+  top: 14px;
+  overflow: hidden;
+}
+.start-now-klik-tombol-start-now-dan-temukan-cara-mudah-untuk-mendaur-ulang-serta-menjaga-lingkungan-bersama-komunitas-peduli-bumi {
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 15px;
+  top: 6px;
+  width: 628px;
+}
+.start-now-klik-tombol-start-now-dan-temukan-cara-mudah-untuk-mendaur-ulang-serta-menjaga-lingkungan-bersama-komunitas-peduli-bumi-span {
+  color: #000000;
+}
+.start-now-klik-tombol-start-now-dan-temukan-cara-mudah-untuk-mendaur-ulang-serta-menjaga-lingkungan-bersama-komunitas-peduli-bumi-span2 {
+  color: #0098ea;
+}
+.frame-3792 {
+  width: 681px;
+  height: 97px;
+  position: absolute;
+  left: 66px;
+  top: 416px;
+  overflow: hidden;
+}
+.mengapa-harus-recycle-mengurangi-pencemaran-lingkungan-menghemat-sumber-daya-alam-menjaga-kebersihan-dan-kesehatan-masyarakat {
+  color: #000000;
+  text-align: left;
+  font-family: "Poppins-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 24px;
+  top: 20px;
+  width: 628px;
+}
+.mengapa-harus-recycle-mengurangi-pencemaran-lingkungan-menghemat-sumber-daya-alam-menjaga-kebersihan-dan-kesehatan-masyarakat-span {
+}
+.mengapa-harus-recycle-mengurangi-pencemaran-lingkungan-menghemat-sumber-daya-alam-menjaga-kebersihan-dan-kesehatan-masyarakat-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+}
+.selamat-datang-di-website-peduli-lingkungan {
+  color: #000000;
+  text-align: left;
+  font-family: "Poppins-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 69px;
+  top: 198px;
+}
+.lovepik-sanitation-worker-pushing-trash-can-to-garbage-png-image-401866972-wh-1200-removebg-preview-1 {
+  width: 456px;
+  height: 456px;
+  position: absolute;
+  left: 754px;
+  top: 246px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
